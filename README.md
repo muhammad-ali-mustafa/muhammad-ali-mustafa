@@ -1,5 +1,43 @@
-# 💫 About Me:
-🔭 I’m currently working on<br><br>Engineering & robotics projects (control systems, automation, embedded systems)<br><br>Academic + internship projects involving mathematical modeling and Python<br><br>Building a solid technical portfolio for industry & MNC roles<br><br>🤝 I’m looking to collaborate on<br><br>Robotics & automation projects<br><br>Applied mathematics / computational projects<br><br>Python-based engineering tools or simulations<br><br>Research-oriented or competition-level projects<br><br>🧠 I’m looking for help with<br><br>Advanced control systems & robotics algorithms<br><br>Industry-grade software practices for engineering projects<br><br>Bridging academic math with real-world engineering problems<br><br>🌱 I’m currently learning<br><br>Python for scientific computing & automation<br><br>Control systems, actuators, and embedded hardware<br><br>Applied mathematics for engineering and data-driven systems<br><br>💬 Ask me about<br><br>Engineering projects & robotics competitions<br><br>Python for math and engineering use-cases<br><br>Turning theory into practical systems<br><br>How to actually survive technical university projects 😄<br><br>⚡ Fun fact<br><br>I enjoy solving engineering problems more than textbook problems—especially when math controls something physical.🔭 I’m currently working on<br>
+<div align="center">
+
+# Muhammad Ali Mustafa
+
+### BS Mechatronics Engineering  
+**Engineering Systems • Robotics • Automation • Applied Computing**
+
+I enjoy working at the intersection of **theory and real-world systems**,  
+where engineering principles actually *control something physical*.
+
+</div>
+
+---
+
+<div align="center">
+
+## 💫 About Me
+
+</div>
+
+🔭 **I’m currently working on**  
+Engineering & robotics projects (control systems, automation, embedded systems), along with academic and internship work using Python and mathematical modeling.
+
+🤝 **I’m looking to collaborate on**  
+Robotics & automation projects, applied mathematics, computational systems, and Python-based engineering tools.
+
+🧠 **I’m looking for help with**  
+Advanced control systems, robotics algorithms, and industry-grade software practices.
+
+🌱 **I’m currently learning**  
+Scientific Python, embedded systems, actuators, and applied mathematics for engineering applications.
+
+✍️ **I write about**  
+Engineering projects, robotics, applied math, Python, and practical problem-solving on Medium.
+
+💬 **Ask me about**  
+Robotics competitions, engineering projects, Python for engineering, and turning theory into real systems.
+
+⚡ **Fun fact**  
+I enjoy engineering problems more than textbook ones—especially when math controls something physical.
 
 
 ## 🌐 Socials:
